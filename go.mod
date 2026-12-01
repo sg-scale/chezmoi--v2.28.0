@@ -1,6 +1,6 @@
 module github.com/twpayne/chezmoi/v2
 
-go 1.18
+go 1.21
 
 require (
 	filippo.io/age v1.0.0
@@ -31,7 +31,7 @@ require (
 	github.com/stretchr/testify v1.8.1
 	github.com/twpayne/go-pinentry v0.2.0
 	github.com/twpayne/go-vfs/v4 v4.1.0
-	github.com/twpayne/go-xdg/v6 v6.0.0
+	github.com/twpayne/go-xdg/v6 v6.1.3
 	github.com/ulikunitz/xz v0.5.10
 	github.com/withfig/autocomplete-tools/integrations/cobra v1.2.1
 	github.com/zalando/go-keyring v0.2.1
@@ -41,7 +41,7 @@ require (
 	golang.org/x/exp v0.0.0-20221211140036-ad323defaf05
 	golang.org/x/oauth2 v0.3.0
 	golang.org/x/sync v0.1.0
-	golang.org/x/sys v0.3.0
+	golang.org/x/sys v0.18.0
 	golang.org/x/term v0.3.0
 	gopkg.in/ini.v1 v1.67.0
 	gopkg.in/yaml.v3 v3.0.1
